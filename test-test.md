@@ -1,1 +1,0 @@
-this page is github wiki page test.
