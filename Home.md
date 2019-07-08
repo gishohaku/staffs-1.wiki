@@ -42,7 +42,7 @@ GitHubWikiでは、すべてのMarkdownファイルはフラットに扱われ�
 
 ```link
 HTTPS: https://github.com/gishohaku/staffs-1.wiki.git
-SSH: git@github.com/gishohaku/staffs-1.wiki.git
+SSH: git@github.com:gishohaku/staffs-1.wiki.git
 ```
 
 特別、あれこれ制約をつけるつもりはないですが、Root直下にバラバラとファイルが拡散してしまうのもあれなので、最低限以下だけ守ってください。
